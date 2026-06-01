@@ -1,5 +1,8 @@
 .env
+*.db
+out/
 __pycache__/
 *.pyc
 .DS_Store
 venv/
+.venv/
